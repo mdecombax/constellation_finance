@@ -11202,6 +11202,10 @@
 "beta": 1.94,
 "sector": "Healthcare"
 },
+"TLS": {
+"beta": 0.913,
+"sector": "Technology"
+},
 "TM": {
 "beta": 0.327,
 "sector": "Consumer Cyclical"
