@@ -411,6 +411,9 @@
 "beta": null,
 "sector": "Industrials"
 },
+"AIFU": {
+"sector": "Financial Services"
+},
 "AIG": {
 "beta": 0.541,
 "sector": "Financial Services"
@@ -3899,6 +3902,10 @@
 "ENTG": {
 "beta": 1.395,
 "sector": "Technology"
+},
+"ENTX": {
+"beta": 1.456,
+"sector": "Healthcare"
 },
 "ENVA": {
 "beta": 1.326,
@@ -7927,6 +7934,10 @@
 "beta": 0.618,
 "sector": "Financial Services"
 },
+"NLST": {
+"beta": 1.334,
+"sector": "Technology"
+},
 "NLY": {
 "beta": 1.272,
 "sector": "Real Estate"
@@ -10216,6 +10227,10 @@
 "beta": 1.133,
 "sector": "Consumer Cyclical"
 },
+"SGHT": {
+"beta": 2.4,
+"sector": "Healthcare"
+},
 "SGI": {
 "beta": 1.249,
 "sector": "Consumer Cyclical"
@@ -10395,6 +10410,10 @@
 "SLG": {
 "beta": 1.597,
 "sector": "Real Estate"
+},
+"SLGL": {
+"beta": 1.237,
+"sector": "Healthcare"
 },
 "SLGN": {
 "beta": 0.74,
