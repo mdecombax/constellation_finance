@@ -387,6 +387,9 @@
 "beta": 0.612,
 "sector": "Industrials"
 },
+"AGXI": {
+"sector": "Industrials"
+},
 "AGYS": {
 "beta": 0.297,
 "sector": "Technology"
@@ -2145,6 +2148,9 @@
 "CARG": {
 "beta": 1.276,
 "sector": "Consumer Cyclical"
+},
+"CARL": {
+"sector": "Healthcare"
 },
 "CARR": {
 "beta": 1.377,
@@ -11510,6 +11516,10 @@
 "TV": {
 "beta": 1.126,
 "sector": "Communication Services"
+},
+"TVGN": {
+"beta": 0.228,
+"sector": "Healthcare"
 },
 "TVTX": {
 "beta": 1.136,
