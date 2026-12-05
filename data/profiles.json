@@ -1205,6 +1205,9 @@
 "beta": 0.847,
 "sector": "Consumer Cyclical"
 },
+"AVZO": {
+"sector": "Healthcare"
+},
 "AWF": {
 "beta": 0.688,
 "sector": "Financial Services"
@@ -8328,6 +8331,10 @@
 "beta": 0.545,
 "sector": "Energy"
 },
+"OBIO": {
+"beta": 0.503,
+"sector": "Healthcare"
+},
 "OBK": {
 "beta": 0.727,
 "sector": "Financial Services"
@@ -8541,6 +8548,10 @@
 "OPLN": {
 "beta": 1.216,
 "sector": "Consumer Cyclical"
+},
+"OPRA": {
+"beta": 1.314,
+"sector": "Communication Services"
 },
 "OPY": {
 "beta": 1.178,
