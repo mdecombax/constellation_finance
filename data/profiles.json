@@ -3477,6 +3477,10 @@
 "beta": null,
 "sector": "Financial Services"
 },
+"DMAC": {
+"beta": 0.932,
+"sector": "Healthcare"
+},
 "DMC": {
 "beta": 0.218,
 "sector": "Consumer Defensive"
@@ -3827,6 +3831,9 @@
 },
 "ELMT": {
 "beta": null,
+"sector": "Industrials"
+},
+"ELRY": {
 "sector": "Industrials"
 },
 "ELS": {
@@ -5897,6 +5904,10 @@
 "INDI": {
 "beta": 2.733,
 "sector": "Technology"
+},
+"INDP": {
+"beta": 0.914,
+"sector": "Healthcare"
 },
 "INDV": {
 "beta": 1.202,
