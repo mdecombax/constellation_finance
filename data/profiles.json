@@ -10203,6 +10203,10 @@
 "beta": -0.031,
 "sector": "Consumer Defensive"
 },
+"SENS": {
+"beta": 1.042,
+"sector": "Healthcare"
+},
 "SEPN": {
 "beta": null,
 "sector": "Healthcare"
