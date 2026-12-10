@@ -2536,6 +2536,10 @@
 "beta": 0.656,
 "sector": "Financial Services"
 },
+"CIX": {
+"beta": 0.792,
+"sector": "Industrials"
+},
 "CL": {
 "beta": 0.304,
 "sector": "Consumer Defensive"
