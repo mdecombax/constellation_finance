@@ -11395,6 +11395,9 @@
 "beta": 0.914,
 "sector": "Consumer Cyclical"
 },
+"TRLN": {
+"sector": "Healthcare"
+},
 "TRLV": {
 "beta": 1.863,
 "sector": "Healthcare"
