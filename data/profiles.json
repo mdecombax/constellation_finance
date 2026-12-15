@@ -6046,6 +6046,10 @@
 "beta": 4.179,
 "sector": "Financial Services"
 },
+"IRLA": {
+"beta": 1.674,
+"sector": "Healthcare"
+},
 "IRM": {
 "beta": 1.227,
 "sector": "Real Estate"
@@ -11468,6 +11472,9 @@
 },
 "TRVI": {
 "beta": 1.081,
+"sector": "Healthcare"
+},
+"TRXB": {
 "sector": "Healthcare"
 },
 "TSAT": {
