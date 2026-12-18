@@ -1066,6 +1066,10 @@
 "beta": 1.169,
 "sector": "Technology"
 },
+"ATER": {
+"beta": 1.039,
+"sector": "Consumer Cyclical"
+},
 "ATEX": {
 "beta": 0.859,
 "sector": "Communication Services"
@@ -4381,6 +4385,10 @@
 "beta": 1.065,
 "sector": "Industrials"
 },
+"FENC": {
+"beta": 1.062,
+"sector": "Healthcare"
+},
 "FER": {
 "beta": 0.797,
 "sector": "Industrials"
@@ -6752,6 +6760,9 @@
 "beta": null,
 "sector": "Real Estate"
 },
+"LIS": {
+"sector": "Industrials"
+},
 "LITE": {
 "beta": 1.533,
 "sector": "Technology"
@@ -7435,6 +7446,9 @@
 "MO": {
 "beta": 0.519,
 "sector": "Consumer Defensive"
+},
+"MOBI": {
+"sector": "Healthcare"
 },
 "MOD": {
 "beta": 1.657,
