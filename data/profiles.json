@@ -1193,6 +1193,9 @@
 "beta": 0.59,
 "sector": "Healthcare"
 },
+"AVRX": {
+"sector": "Healthcare"
+},
 "AVT": {
 "beta": 1.106,
 "sector": "Technology"
