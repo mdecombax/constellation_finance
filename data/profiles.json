@@ -1508,6 +1508,10 @@
 "beta": 1.591,
 "sector": "Financial Services"
 },
+"BEP": {
+"beta": 0.881,
+"sector": "Utilities"
+},
 "BEPC": {
 "beta": 1.128,
 "sector": "Utilities"
