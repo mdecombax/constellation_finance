@@ -9619,6 +9619,10 @@
 "beta": 0.161,
 "sector": "Financial Services"
 },
+"RCEL": {
+"beta": 1.977,
+"sector": "Healthcare"
+},
 "RCI": {
 "beta": 0.782,
 "sector": "Communication Services"
