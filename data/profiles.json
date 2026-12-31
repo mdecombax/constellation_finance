@@ -8760,6 +8760,10 @@
 "beta": -0.196,
 "sector": "Industrials"
 },
+"PANL": {
+"beta": 0.84,
+"sector": "Industrials"
+},
 "PANW": {
 "beta": 0.77,
 "sector": "Technology"
@@ -12763,6 +12767,10 @@
 "ZION": {
 "beta": 0.819,
 "sector": "Financial Services"
+},
+"ZIP": {
+"beta": 1.32,
+"sector": "Communication Services"
 },
 "ZJYL": {
 "beta": 7.322,
